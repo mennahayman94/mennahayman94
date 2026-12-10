@@ -53,7 +53,7 @@ Building scalable software. Designing reliable systems. Solving real-world engin
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/menna-ayman-9973a4102/)
-
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/mennaayman94/)
 ---
 
 <sub>Building software with purpose, one system at a time.</sub>
