@@ -1,5 +1,5 @@
 # Menna Ayman
-### Senior Full Stack Software Engineer | FinTech | Backend Engineering
+### Senior Full Stack Software Engineer | FinTech | Backend Engineering | AI
 
 Building scalable software. Designing reliable systems. Solving real-world engineering challenges.
 
