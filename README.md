@@ -3,19 +3,6 @@
 
 Building scalable software. Designing reliable systems. Solving real-world engineering challenges.
 
-I’m a Software Engineer with **5 years of experience** building full-stack applications, backend services, and fintech solutions. I enjoy working across the stack, with a particular passion for backend engineering, distributed systems, and scalable architectures.
-
----
-
-### About Me
-
-- 💳 Building fintech and payment solutions.
-- ⚙️ Developing backend services and microservice architectures.
-- 🌐 Creating modern web applications with React and TypeScript.
-- 🔄 Working with event-driven architectures and asynchronous processing.
-- 🏗️ Interested in system design, scalability, and software architecture.
-- 🤖 Exploring AI Engineering, LLMs, and RAG systems.
-
 ---
 
 ### Tech Stack
@@ -62,21 +49,10 @@ I’m a Software Engineer with **5 years of experience** building full-stack app
 
 ---
 
-### Currently Exploring
-
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- AI Agents & Tool Calling
-- Production-ready AI Applications
-
----
-
 ### Let's Connect
 
-I'm always open to connecting with engineers, discussing technical challenges, and exploring opportunities to build impactful products.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/menna-ayman-9973a4102/)
 
 ---
 
